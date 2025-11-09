@@ -1,0 +1,116 @@
+.collaborations {
+  position: relative;
+  padding: 150px 0;
+}
+
+.collaborations-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.collaborations-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.collaborations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 50px;
+  margin-top: 60px;
+}
+
+.collaboration-card {
+  padding: 50px 40px;
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.8) 0%, rgba(10, 10, 10, 0.8) 100%);
+  border: 2px solid rgba(212, 175, 55, 0.3);
+  border-radius: 4px;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.collaboration-card::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.collaboration-card:hover::after {
+  opacity: 1;
+}
+
+.collaboration-card:hover {
+  border-color: var(--accent-gold);
+  box-shadow: 0 20px 60px rgba(212, 175, 55, 0.3);
+  transform: translateY(-5px);
+}
+
+.collaboration-icon {
+  font-size: 56px;
+  color: var(--accent-gold);
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.collaboration-type {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: var(--text-primary);
+  position: relative;
+  z-index: 1;
+}
+
+.collaboration-list {
+  list-style: none;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.collaboration-item {
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin-bottom: 15px;
+  padding-left: 30px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.collaboration-bullet {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  background: var(--accent-gold);
+  border-radius: 50%;
+}
+
+.collaboration-item:hover {
+  color: var(--accent-gold);
+  padding-left: 35px;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .collaborations-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .collaboration-card {
+    padding: 40px 30px;
+  }
+}
+

@@ -1,0 +1,147 @@
+.contact {
+  position: relative;
+  padding: 150px 0 100px;
+}
+
+.contact-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.contact-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 60px;
+  margin-top: 60px;
+}
+
+.contact-section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: var(--accent-gold);
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: rgba(26, 26, 26, 0.5);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  border-color: var(--accent-gold);
+  background: rgba(26, 26, 26, 0.8);
+}
+
+.social-icon {
+  font-size: 32px;
+  color: var(--accent-gold);
+}
+
+.social-info {
+  flex: 1;
+}
+
+.social-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.social-handle {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.contact-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: rgba(26, 26, 26, 0.5);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  transition: all 0.3s ease;
+}
+
+.contact-detail-item:hover {
+  border-color: var(--accent-gold);
+  background: rgba(26, 26, 26, 0.8);
+}
+
+.contact-detail-icon {
+  font-size: 24px;
+  color: var(--accent-gold);
+}
+
+.contact-detail-content {
+  flex: 1;
+}
+
+.contact-detail-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+
+.contact-detail-value {
+  font-size: 16px;
+  color: var(--text-primary);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-detail-value:hover {
+  color: var(--accent-gold);
+}
+
+.footer {
+  margin-top: 100px;
+  padding: 40px 0;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .contact-sections {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .contact-section-title {
+    font-size: 24px;
+  }
+}
+
